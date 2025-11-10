@@ -125,6 +125,17 @@ export default function RegisterPage() {
 
       {/* 💬 Mostramos el mensaje de éxito o error */}
       {message && <p className="mt-4 text-center">{message}</p>}
+      de registro a login
+      {/* 🔗 Enlace a la página de login */}
+      <p className="mt-4 text-center">
+        ¿Ya tienes cuenta?{" "}
+        <button
+          onClick={() => router.push("/login")}
+          className="text-blue-600 underline"
+        >
+          Inicia sesión aquí
+        </button>
+      </p>
     </div>
   );
 }

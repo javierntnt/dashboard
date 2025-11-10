@@ -75,6 +75,16 @@ export default function LoginPage() {
       </form>
 
       {message && <p className="mt-4 text-center">{message}</p>}
+      {/* 🔗 Enlace a la página de registro */}
+      <p className="mt-4 text-center">
+        ¿No tienes cuenta?{" "}
+        <button
+          onClick={() => router.push("/register")}
+          className="text-blue-600 underline"
+        >
+          Regístrate aquí
+        </button>
+      </p>
     </div>
   );
 }
